@@ -1,0 +1,9 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "tiktok hikaye indirici — toksaves",
+  "description": "TikTok hikayelerini filigransız, HD kalitede ve ücretsiz indirmenin adım adım rehberi.",
+  "logo": { "light": "/logo.jpg", "dark": "/logo.jpg" },
+  "favicon": "/logo.jpg",
+  "navigation": { "groups": [ { "group": "Rehber", "pages": ["index"] } ] }
+}
